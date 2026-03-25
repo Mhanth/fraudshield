@@ -1,0 +1,16 @@
+# Node
+**/node_modules/
+**/dist/
+
+# Python
+**/__pycache__/
+**/*.pyc
+
+# Env
+**/.env
+**/.env.local
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
